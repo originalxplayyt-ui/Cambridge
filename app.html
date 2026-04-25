@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cambridge Students Banner</title>
+    <link rel="icon" href="./image copy 3.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body >
+
+
+
+ <header class="bg-white sticky top-0 z-50 shadow-sm">
+        <nav id="navbar" class="container  mx-auto px-6 py-4 flex items-center justify-between">
+            <div class="flex items-center space-x-8 relative left-20 ">
+               <a href="index.html"><img src="./image copy.png" alt="Logo" class="h-10"></a>
+                <ul class="hidden md:flex space-x-6  text-gray-700">
+                    <a href="./kurslar.html">
+                        <li class="hover:text-blue-600 cursor-pointer transition">Kurslar</li>
+                    </a>
+                    <a href="https://cambridgeonline.uz/branches">
+                        <li class="hover:text-blue-600 cursor-pointer transition">Filiallar</li>
+                    </a>
+                    <a href="./ariza.html">
+                        <li class="hover:text-blue-600 cursor-pointer transition">Karyera</li>
+                    </a>
+                    <a href="https://cambridgeonline.uz/ielts-mock">
+                        <li class="hover:text-blue-600 cursor-pointer transition">IELTS Mock</li>
+                    </a>
+                    <a href="https://cambridgeonline.uz/certificates">
+                        <li class="hover:text-blue-600 cursor-pointer transition">Sertifikat</li>
+                    </a>
+                </ul>
+            </div>
+            <div class="flex items-center space-x-4 relative right-[-200px] ">
+                <div class="relative inline-block text-left" id="lang-menu">
+                    <button type="button" onclick="toggleDropdown()"
+                        class="inline-flex items-center justify-between w-32 rounded-md bg-white px-3 py-2 text-sm font-medium text-gray-700 shadow-sm hover:bg-gray-50 focus:outline-none">
+                        <div class="flex items-center">
+                            <img id="selected-flag" src="https://flagcdn.com/w40/uz.png"
+                                class="mr-2 w-5 h-auto rounded-sm" alt="UZ">
+                            <span id="selected-text">Uzb</span>
+                        </div>
+                        <svg class="h-4 w-4 ml-1 text-gray-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7">
+                            </path>
+                        </svg>
+                    </button>
+
+                    <div id="dropdown-list"
+                        class="hidden absolute left-0 mt-2 w-32 origin-top-right rounded-md bg-white shadow-lg ring-1 ring-black ring-opacity-5 z-20">
+                        <div class="py-1">
+                            <button onclick="changeLang('Rus', 'ru')"
+                                class="flex items-center w-full px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">
+                                <img src="https://flagcdn.com/w40/ru.png" class="mr-2 w-5 h-auto rounded-sm" alt="RU">
+                                Rus
+                            </button>
+
+                            <button onclick="changeLang('Eng', 'gb')"
+                                class="flex items-center w-full px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">
+                                <img src="https://flagcdn.com/w40/gb.png" class="mr-2 w-5 h-auto rounded-sm" alt="EN">
+                                Eng
+                            </button>
+
+                            <button onclick="changeLang('Uzb', 'uz')"
+                                class="flex items-center w-full px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 border-t border-gray-50">
+                                <img src="https://flagcdn.com/w40/uz.png" class="mr-2 w-5 h-auto rounded-sm" alt="UZ">
+                                Uzb
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <a href="https://cambridgeonline.uz/offer">
+                    <button
+                        class="bg-[#109cfc] hover:shadow-xl text-white px-6 py-2 rounded-xl transition duration-300">Ommaviy
+                        oferta</button>
+                </a>
+                <a href="./tolov.html">
+                        <button
+                            class="bg-[#24a1de] hover:bg-[#1e88bc] text-white font-medium py-3 px-8 rounded-xl transition-all w-full md:w-auto">
+                            Onlayn to'lash
+                        </button>
+                    </a>
+            </div>
+            
+        </nav>
+    </header>
+
+
+
+
+<section class="bg-white flex items-center justify-center min-h-screen p-6" >
+<div class="max-w-xl">
+        <h1 class="text-[52px] leading-[1.1] font-[800] text-[#000845] mb-8 tracking-tight">
+            Cambridge Students' app bilan gibrid ta'lim!
+        </h1>
+
+        <p class="text-[#8e95ae] text-[18px] leading-[1.6] mb-10 max-w-lg">
+            Shaxsiy kabinetingizga kirish uchun Cambridge Students' appdan foydalaning. Ilovamizni quyidagi havola orqali o'tib yuklab oling.
+        </p>
+
+        <div class="flex flex-wrap gap-4">
+            <a href="https://play.google.com/store/apps/details?id=uz.cambridge.online" class="transition-transform active:scale-95">
+                <img src="https://cambridgeonline.uz/images/google-play.svg" 
+                     alt="Get it on Google Play" 
+                     class="h-[60px] w-auto rounded-lg">
+            </a>
+
+            <a href="https://apps.apple.com/uz/app/cambridge-student-app/id6444906132" class="transition-transform active:scale-95">
+                <img src="https://cambridgeonline.uz/images/app-store.svg" 
+                     alt="Download on the App Store" 
+                     class="h-[60px] w-auto rounded-lg">
+            </a>
+        </div>
+    </div>
+<img class="w-[700px]" src="https://cambridgeonline.uz/images/download-app.png" alt="">
+</section>
+
+
+
+    
+</body>
+</html>
